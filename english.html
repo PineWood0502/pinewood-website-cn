@@ -1,0 +1,484 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pinewood Academy — Beyond Imagination · Crafted for Tomorrow</title>
+  <meta name="description" content="Pinewood Academy offers bespoke academic mentorship for ambitious high schoolers, undergrads, master's, and PhD students: 1-on-1 faculty research, small seminars, custom subject tutoring (Engineering, Physics, Mathematics), and international competitions (John Locke, TCR, ISEF)." />
+  <!-- China-safe build: no external font CDN; uses local system fonts only -->
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body class="en">
+
+<!-- shared decorative SVG library -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="dia" viewBox="0 0 24 24"><path d="M12 1 L23 12 L12 23 L1 12 Z"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="M12 2l2.4 6.5L21 10l-5.3 4.2L17.4 21 12 17 6.6 21l1.7-6.8L3 10l6.6-1.5z"/></symbol>
+    <symbol id="ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke-width="3"/></symbol>
+    <symbol id="squig" viewBox="0 0 60 14"><path d="M2 7 Q 10 0, 17 7 T 32 7 T 47 7 T 60 7" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path d="M13 1 L4 14 H11 L10 23 L20 9 H13 Z"/></symbol>
+    <symbol id="leaf" viewBox="0 0 24 24"><path d="M3 21 C 3 9, 12 3, 21 3 C 21 12, 15 21, 3 21 Z"/></symbol>
+
+    <!-- Cubist-style mentor portraits (fictional, original geometric faces) -->
+    <symbol id="m1" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><ellipse cx="40" cy="14" rx="14" ry="9" fill="#3D2B1F"/><polygon points="26,30 28,20 40,14 52,20 54,30 50,38 30,38" fill="#3D2B1F"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><rect x="33" y="41" width="5" height="1" fill="#1F1A18"/><rect x="43" y="41" width="5" height="1" fill="#1F1A18"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#B5612E"/><circle cx="25" cy="50" r="1.6" fill="#C9A46B"/><circle cx="55" cy="50" r="1.6" fill="#C9A46B"/></symbol>
+    <symbol id="m2" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#2A8B8B"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><path d="M24 38 Q 24 22 40 18 Q 56 22 56 38 L 50 36 L 48 30 L 32 30 L 30 36 Z" fill="#1F1A18"/><g stroke="#1F1A18" stroke-width="1" fill="rgba(255,255,255,0.05)"><circle cx="34" cy="44" r="3.5"/><circle cx="46" cy="44" r="3.5"/><line x1="37.5" y1="44" x2="42.5" y2="44"/></g><circle cx="34" cy="44" r="0.9" fill="#1F1A18"/><circle cx="46" cy="44" r="0.9" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#A04420"/></symbol>
+    <symbol id="m3" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#5C3E2A"/><polygon points="20,70 16,30 26,22 26,68" fill="#5C3E2A"/><polygon points="60,70 64,30 54,22 54,68" fill="#5C3E2A"/><polygon points="34,55 46,55 48,68 32,68" fill="#A06B40"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#C28858"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#D9A77E"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#A06B40"/><path d="M26 38 Q 24 20 40 14 Q 56 20 54 38 L 50 30 L 30 30 Z" fill="#5C3E2A"/><rect x="33" y="41" width="5" height="1" fill="#3A2410"/><rect x="43" y="41" width="5" height="1" fill="#3A2410"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#7A3914"/></symbol>
+    <symbol id="m4" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="34,55 46,55 48,68 32,68" fill="#A06B40"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#C28858"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#D9A77E"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#A06B40"/><path d="M26 38 Q 26 22 40 18 Q 54 22 54 38 L 50 28 L 30 28 Z" fill="#888888"/><polygon points="28,52 52,52 50,62 46,66 34,66 30,62" fill="#888888"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><rect x="33" y="41" width="5" height="1" fill="#5C5C5C"/><rect x="43" y="41" width="5" height="1" fill="#5C5C5C"/></symbol>
+    <symbol id="m5" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#2A8B8B"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,30 52,30 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,30 52,30 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,30 40,30 40,60 34,60 26,52" fill="#C99A6E"/><polygon points="26,36 30,40 30,30 28,32" fill="#6E6C6C"/><polygon points="54,36 50,40 50,30 52,32" fill="#6E6C6C"/><g stroke="#1F1A18" stroke-width="1" fill="rgba(255,255,255,0.05)"><circle cx="34" cy="44" r="3.8"/><circle cx="46" cy="44" r="3.8"/><line x1="37.8" y1="44" x2="42.2" y2="44"/></g><circle cx="34" cy="44" r="0.9" fill="#1F1A18"/><circle cx="46" cy="44" r="0.9" fill="#1F1A18"/></symbol>
+    <symbol id="m6" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="34,55 46,55 48,68 32,68" fill="#6E4528"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#95643F"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#B58660"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#6E4528"/><g fill="#1F1A18"><circle cx="28" cy="22" r="5"/><circle cx="35" cy="18" r="5"/><circle cx="42" cy="17" r="5"/><circle cx="49" cy="18" r="5"/><circle cx="55" cy="22" r="5"/><circle cx="26" cy="30" r="4"/><circle cx="54" cy="30" r="4"/></g><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#5A2E14"/></symbol>
+    <symbol id="m7" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#1F2A2C"/><polygon points="20,70 16,30 26,22 26,68" fill="#1F1A18"/><polygon points="60,70 64,30 54,22 54,68" fill="#1F1A18"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><path d="M26 38 Q 24 20 40 14 Q 56 20 54 38 L 50 30 L 30 30 Z" fill="#1F1A18"/><g stroke="#1F1A18" stroke-width="1" fill="rgba(255,255,255,0.05)"><circle cx="34" cy="44" r="3.5"/><circle cx="46" cy="44" r="3.5"/><line x1="37.5" y1="44" x2="42.5" y2="44"/></g><circle cx="34" cy="44" r="0.9" fill="#1F1A18"/><circle cx="46" cy="44" r="0.9" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#8B3018"/></symbol>
+    <symbol id="m8" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#5C3E2A"/><ellipse cx="64" cy="32" rx="6" ry="12" fill="#3D2B1F"/><polygon points="34,55 46,55 48,68 32,68" fill="#A06B40"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#C28858"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#D9A77E"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#A06B40"/><path d="M26 38 Q 26 20 40 16 Q 56 18 56 30 L 54 24 L 30 26 Z" fill="#3D2B1F"/><rect x="33" y="41" width="5" height="1" fill="#1F1A18"/><rect x="43" y="41" width="5" height="1" fill="#1F1A18"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#A04420"/></symbol>
+    <symbol id="m9" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><path d="M26 38 Q 26 20 40 16 Q 54 20 54 38 L 50 26 L 32 30 L 30 28 Z" fill="#999A9A"/><rect x="33" y="41" width="5" height="1" fill="#5C5C5C"/><rect x="43" y="41" width="5" height="1" fill="#5C5C5C"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#A04420"/></symbol>
+    <symbol id="m10" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#2A8B8B"/><circle cx="40" cy="22" r="20" fill="#1F1A18"/><polygon points="34,55 46,55 48,68 32,68" fill="#6E4528"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#95643F"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#B58660"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#6E4528"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#5A2E14"/><circle cx="22" cy="48" r="2" fill="none" stroke="#C9A46B" stroke-width="1.2"/><circle cx="58" cy="48" r="2" fill="none" stroke="#C9A46B" stroke-width="1.2"/></symbol>
+    <symbol id="m11" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#ED9E76"/><polygon points="34,55 46,55 48,68 32,68" fill="#A06B40"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#C28858"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#D9A77E"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#A06B40"/><path d="M26 38 Q 26 22 40 18 Q 54 22 54 38 L 50 28 L 30 28 Z" fill="#5C3E2A"/><g stroke="#1F1A18" stroke-width="1" fill="rgba(255,255,255,0.05)"><circle cx="34" cy="44" r="3.5"/><circle cx="46" cy="44" r="3.5"/><line x1="37.5" y1="44" x2="42.5" y2="44"/></g><circle cx="34" cy="44" r="0.9" fill="#1F1A18"/><circle cx="46" cy="44" r="0.9" fill="#1F1A18"/></symbol>
+    <symbol id="m12" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="34,55 46,55 48,68 32,68" fill="#6E4528"/><polygon points="28,30 52,30 54,52 46,60 34,60 26,52" fill="#95643F"/><polygon points="40,30 52,30 54,52 46,60 40,60" fill="#B58660"/><polygon points="28,30 40,30 40,60 34,60 26,52" fill="#6E4528"/><rect x="33" y="41" width="5" height="1" fill="#1F1A18"/><rect x="43" y="41" width="5" height="1" fill="#1F1A18"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#5A2E14"/></symbol>
+    <symbol id="m13" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="20,70 16,30 26,22 26,68" fill="#B8985C"/><polygon points="60,70 64,30 54,22 54,68" fill="#B8985C"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><path d="M26 38 Q 24 20 40 14 Q 56 20 54 38 L 50 30 L 30 30 Z" fill="#B8985C"/><rect x="33" y="41" width="5" height="1" fill="#7A5C2E"/><rect x="43" y="41" width="5" height="1" fill="#7A5C2E"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#A04420"/></symbol>
+    <symbol id="m14" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#2A8B8B"/><polygon points="34,55 46,55 48,68 32,68" fill="#6E4528"/><polygon points="28,34 52,34 54,52 46,60 34,60 26,52" fill="#95643F"/><polygon points="40,34 52,34 54,52 46,60 40,60" fill="#B58660"/><polygon points="28,34 40,34 40,60 34,60 26,52" fill="#6E4528"/><path d="M26 34 Q 26 24 40 22 Q 54 24 54 34 L 50 28 L 30 30 Z" fill="#3A2410"/><rect x="33" y="41" width="5" height="1" fill="#1F1A18"/><rect x="43" y="41" width="5" height="1" fill="#1F1A18"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#5A2E14"/></symbol>
+    <symbol id="m15" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="34,55 46,55 48,68 32,68" fill="#A06B40"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#C28858"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#D9A77E"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#A06B40"/><path d="M22 40 Q 22 18 40 14 Q 58 18 58 40 L 54 38 L 54 32 L 50 28 L 30 28 L 26 32 L 26 38 Z" fill="#1F1A18"/><g stroke="#1F1A18" stroke-width="1" fill="rgba(255,255,255,0.05)"><circle cx="34" cy="44" r="3.5"/><circle cx="46" cy="44" r="3.5"/><line x1="37.5" y1="44" x2="42.5" y2="44"/></g><circle cx="34" cy="44" r="0.9" fill="#1F1A18"/><circle cx="46" cy="44" r="0.9" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#8B3018"/></symbol>
+    <symbol id="m16" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#5C3E2A"/><circle cx="40" cy="10" r="9" fill="#1F1A18"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><path d="M26 38 Q 26 22 40 18 Q 54 22 54 38 L 52 30 L 48 36 L 32 36 L 28 30 Z" fill="#1F1A18"/><rect x="33" y="41" width="5" height="1" fill="#1F1A18"/><rect x="43" y="41" width="5" height="1" fill="#1F1A18"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#8B3018"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============== NAV ============== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo" aria-label="Pinewood Academy">
+      <img src="assets/logo-original.png" alt="Pinewood Academy" />
+    </a>
+    <nav class="nav__links" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#programs">Programs</a>
+      <a href="#process">Journey</a>
+      <a href="#outcomes">Outcomes</a>
+      <a href="#faculty">Faculty</a>
+      <a href="#contact" class="nav__cta">Contact →</a>
+      <div class="lang">
+        <a href="index.html" class="lang__alt">中</a>
+        <span class="lang__cur">EN</span>
+      </div>
+    </nav>
+    <button class="nav__burger" aria-label="Menu" aria-controls="mobileMenu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav__mobile" id="mobileMenu" hidden>
+    <a href="#about">About</a>
+    <a href="#programs">Programs</a>
+    <a href="#process">Journey</a>
+    <a href="#outcomes">Outcomes</a>
+    <a href="#faculty">Faculty</a>
+    <a href="#contact" class="nav__cta">Contact</a>
+    <a href="index.html" class="lang-m">中文版 →</a>
+  </nav>
+</header>
+
+<a id="top"></a>
+
+<!-- ============== HERO ============== -->
+<section class="hero">
+  <svg class="sc sc-1" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-2" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="sc sc-4" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-5" aria-hidden="true"><use href="#leaf"/></svg>
+
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow">Pinewood Academy · 松灵学院</p>
+      <h1 class="hero__title">
+        Explore the unknown,<br/>
+        <span class="hero__highlight">light the future.</span>
+        <svg class="hl-squig" aria-hidden="true"><use href="#squig"/></svg>
+      </h1>
+      <p class="hero__sub">
+        Bespoke academic mentorship and research pathways for ambitious high schoolers, undergrads, master's &amp; PhD students —<br/>
+        guided by world-class faculty and industry leaders who take your curiosity seriously.
+      </p>
+      <div class="hero__cta">
+        <a href="#programs" class="btn btn--primary">Explore Programs</a>
+        <a href="#contact" class="btn btn--ghost">Get in Touch →</a>
+      </div>
+      <div class="hero__tag">Beyond Imagination　|　Crafted for Tomorrow</div>
+    </div>
+
+    <div class="hero__media">
+      <div class="hero__diamond">
+        <img src="assets/hero-science.png" alt="Pinewood students exploring a research lab" />
+      </div>
+      <span class="shape shape--blob blob-1" aria-hidden="true"></span>
+      <span class="shape shape--blob blob-2" aria-hidden="true"></span>
+      <span class="shape shape--circle circle-1" aria-hidden="true"></span>
+      <svg class="shape shape--star" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l2.4 6.5L21 10l-5.3 4.2L17.4 21 12 17 6.6 21l1.7-6.8L3 10l6.6-1.5z"/></svg>
+      <svg class="shape shape--bolt" aria-hidden="true"><use href="#bolt"/></svg>
+    </div>
+  </div>
+
+  <svg class="hero__wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 60 C 240 0, 480 100, 720 60 S 1200 20, 1440 60 L1440 80 L0 80 Z" />
+  </svg>
+</section>
+
+<!-- ============== STATS BAND ============== -->
+<section class="stats">
+  <div class="container">
+    <div class="stats__grid">
+      <svg class="stats__deco s-d-1" aria-hidden="true"><use href="#dia"/></svg>
+      <svg class="stats__deco s-d-2" aria-hidden="true"><use href="#star"/></svg>
+
+      <div class="stat">
+        <div class="stat__num">100<span>+</span></div>
+        <div class="stat__lbl">Faculty from Top Schools</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">1000<span>+</span></div>
+        <div class="stat__lbl">Industry Experts</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">50<span>+</span></div>
+        <div class="stat__lbl">Subjects &amp; Competitions</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">100<span>%</span></div>
+        <div class="stat__lbl">Personalized Path</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ABOUT ============== -->
+<section class="about" id="about">
+  <svg class="sc sc-6" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="sc sc-7" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-8" aria-hidden="true"><use href="#squig"/></svg>
+
+  <div class="container about__grid">
+    <div class="about__media">
+      <img src="assets/about-photo.jpg" alt="Pinewood Academy academic environment" class="about__photo" />
+      <span class="shape shape--blob blob-3" aria-hidden="true"></span>
+      <span class="shape shape--ring ring-1" aria-hidden="true"></span>
+    </div>
+    <div class="about__copy">
+      <p class="eyebrow eyebrow--peach">About Pinewood</p>
+      <h2 class="h2">We believe every student deserves a <span class="u-mark">one-of-a-kind</span> future.</h2>
+      <p class="lead">
+        Pinewood Academy delivers personalized academic support and high-end project consulting.
+        We design a complete pathway — from coursework to research to competition — around each
+        student's interests, strengths, and university aspirations.
+      </p>
+      <p>
+        In a traditional system, students rarely encounter rigorous research, real literature work,
+        or world-class mentors until graduate school. At Pinewood, students at every level —
+        high school through PhD — step directly into the studios of leading scientists and industry
+        voices, exploring the complexity and beauty of the world through research, curiosity, and creation.
+      </p>
+      <ul class="about__bullets">
+        <li><strong>Personalized</strong> — 1-on-1 advisory interviews map your interests to a target-school profile.</li>
+        <li><strong>High-caliber</strong> — Faculty, PhD candidates, and industry experts mentor the entire research lifecycle.</li>
+        <li><strong>Human</strong> — Dedicated program managers walk alongside every student through pace and progress.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PROGRAMS ============== -->
+<section class="programs" id="programs">
+  <svg class="sc sc-9" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-10" aria-hidden="true"><use href="#bolt"/></svg>
+  <svg class="sc sc-11" aria-hidden="true"><use href="#ring"/></svg>
+
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow">Program Lineup</p>
+      <h2 class="h2">A <span class="u-mark">tailored path</span> for every kind of curiosity.</h2>
+      <p class="section-head__sub">
+        From faculty-led research to small seminars, subject tutoring, and international competitions —
+        Pinewood prepares the road you want to take.
+      </p>
+    </header>
+
+    <div class="programs__grid">
+      <article class="card card--teal">
+        <div class="card__media">
+          <img src="assets/p-1v1.jpg" alt="One-on-one faculty mentorship" loading="lazy"/>
+          <div class="card__chip">Mentor 1v1</div>
+        </div>
+        <div class="card__body">
+          <span class="card__tag">01 / Faculty 1-on-1</span>
+          <h3 class="card__title">1-on-1 Faculty Research</h3>
+          <p>
+            Work directly with leading professors, one student at a time. Define your research question,
+            train rigorously in methodology, and produce work that travels with you to college and beyond.
+          </p>
+          <ul class="card__points">
+            <li>Topic selection · Literature review</li>
+            <li>Independent research · Data analysis</li>
+            <li>Paper writing · Recommendation support</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card card--cream">
+        <div class="card__media">
+          <img src="assets/p-class.jpg" alt="Small faculty-led seminar" loading="lazy"/>
+          <div class="card__chip">Small Class</div>
+        </div>
+        <div class="card__body">
+          <span class="card__tag">02 / Small Seminar</span>
+          <h3 class="card__title">Faculty Small Seminars</h3>
+          <p>
+            Intimate 3–6 person seminars taught by top faculty. Wide-angle, cross-disciplinary discussion —
+            from STEM to humanities, business, and the arts.
+          </p>
+          <ul class="card__points">
+            <li>3–6 students per cohort</li>
+            <li>Peer-driven inquiry · Socratic style</li>
+            <li>Translates directly into application narratives</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card card--peach">
+        <div class="card__media">
+          <img src="assets/p-tutor.jpg" alt="Custom subject tutoring" loading="lazy"/>
+          <div class="card__chip">Custom Tutor</div>
+        </div>
+        <div class="card__body">
+          <span class="card__tag">03 / Custom Tutor</span>
+          <h3 class="card__title">Custom Subject Tutoring</h3>
+          <p>
+            Targeted 1-on-1 acceleration for your current bottleneck, target score, or admissions goal.
+            From core STEM to niche competition subjects — flexible scheduling, your pace.
+          </p>
+          <ul class="card__points">
+            <li>Engineering</li>
+            <li>Physics</li>
+            <li>Mathematics &amp; more</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card card--mint">
+        <div class="card__media">
+          <img src="assets/p-essay.jpg" alt="International essay competitions" loading="lazy"/>
+          <div class="card__chip">Competitions</div>
+        </div>
+        <div class="card__body">
+          <span class="card__tag">04 / Competitions</span>
+          <h3 class="card__title">International Competitions</h3>
+          <p>
+            End-to-end support from prompt analysis to final submission — writing, methodology, sourcing,
+            polish. We walk every step with you.
+          </p>
+          <ul class="card__points">
+            <li>John Locke Essay Competition</li>
+            <li>The Concord Review (TCR)</li>
+            <li>ISEF — Intl. Science &amp; Engineering Fair &amp; more</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PROCESS ============== -->
+<section class="process" id="process">
+  <svg class="sc sc-12" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="sc sc-13" aria-hidden="true"><use href="#leaf"/></svg>
+  <svg class="sc sc-14" aria-hidden="true"><use href="#dia"/></svg>
+
+  <div class="container">
+    <header class="section-head section-head--center">
+      <p class="eyebrow eyebrow--peach">Research Journey</p>
+      <h2 class="h2">Six chapters that turn an idea into <span class="u-mark">a finished study</span>.</h2>
+      <p class="section-head__sub">
+        Each stage has a clear goal and execution checklist. Faculty and program managers walk in
+        parallel — no research left half-done.
+      </p>
+    </header>
+
+    <ol class="steps">
+      <li class="step">
+        <span class="step__num">01</span>
+        <h4>Topic &amp; Foundation</h4>
+        <p>Translate interest and university profile into a workable research question — with a clear hypothesis and plan.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">02</span>
+        <h4>Literature Review</h4>
+        <p>Systematic search of high-quality sources. Build your own knowledge map and locate where your work fits in.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">03</span>
+        <h4>Methodology &amp; Data</h4>
+        <p>Experiments, surveys, fieldwork, or frontier data — pick the method that fits your discipline and start doing the work.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">04</span>
+        <h4>Analysis &amp; Findings</h4>
+        <p>Interpret results under faculty guidance. Confirm or challenge your hypothesis and push further into the question.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">05</span>
+        <h4>Discussion &amp; Conclusion</h4>
+        <p>Position your study within its field, distill contributions and limits, and shape the core narrative of your paper.</p>
+      </li>
+      <li class="step">
+        <span class="step__num">06</span>
+        <h4>Final Paper &amp; References</h4>
+        <p>Polish for submission and align faculty letters of recommendation — leverage that travels with you to admissions.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============== OUTCOMES (6 cards 3x2) ============== -->
+<section class="outcomes" id="outcomes">
+  <svg class="sc sc-15" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="sc sc-16" aria-hidden="true"><use href="#dia"/></svg>
+
+  <div class="container outcomes__grid">
+    <div class="outcomes__intro">
+      <p class="eyebrow">Project Outcomes</p>
+      <h2 class="h2">Not just another paper, research project, or patent.<br/>A new <span class="u-mark-light">way of seeing</span> the world.</h2>
+      <p>
+        A Pinewood program doesn't end with a paper or an award — it ends with a measurable lift
+        in how you think, write, and look ahead, academically and professionally.
+      </p>
+    </div>
+
+    <div class="outcomes__cards">
+      <div class="oc"><h4>Interdisciplinary Mindset</h4><p>Synthesize science, humanities, art, and social questions through multi-angle inquiry.</p></div>
+      <div class="oc"><h4>Academic Output</h4><p>A real paper, research plan, or business case study — a portfolio that proves the work.</p></div>
+      <div class="oc"><h4>Real-World Skills</h4><p>Hands-on research workflow that transfers to school, internship, and career.</p></div>
+      <div class="oc"><h4>Faculty References</h4><p>Letters authored by faculty, PhDs, and industry experts — high-quality endorsements for admissions.</p></div>
+      <div class="oc"><h4>Career Roadmap</h4><p>Deep conversations with mentors that surface majors, industries, and pathways early.</p></div>
+      <div class="oc"><h4>Critical Thinking</h4><p>Argue with evidence; think with method. Build judgment that holds up under scrutiny.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FACULTY ============== -->
+<section class="faculty" id="faculty">
+  <svg class="sc sc-17" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-18" aria-hidden="true"><use href="#leaf"/></svg>
+
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow eyebrow--peach">Faculty</p>
+      <h2 class="h2">Mentors from the <span class="u-mark">names you've been dreaming of</span>.</h2>
+      <p class="section-head__sub">
+        Our mentor network spans the Ivy League, Oxbridge, and world-class research universities —
+        covering humanities, social sciences, STEM, and business.
+      </p>
+    </header>
+
+    <div class="mentors-grid">
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m1"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. E</h4><p class="mentor__field">Cornell · Global Development · Policy</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m2"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. B</h4><p class="mentor__field">Cornell · Climate · Sustainability</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m3"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. B</h4><p class="mentor__field">Oxford · Oriental Studies · Middle East</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m4"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. B</h4><p class="mentor__field">Cambridge · Social &amp; Political Theory</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m5"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. W</h4><p class="mentor__field">Brown · East Asian Studies · Film</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m6"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. G</h4><p class="mentor__field">UPenn · Chinese Intellectual History</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m7"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. R</h4><p class="mentor__field">UPenn · US Constitutional Law</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m8"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. Z</h4><p class="mentor__field">Princeton · Environmental Governance</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m9"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. P</h4><p class="mentor__field">U Chicago · Silk Road · Religious History</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m10"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. K</h4><p class="mentor__field">MIT · Philosophy of Language</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m11"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. H</h4><p class="mentor__field">Columbia · Islamic Jurisprudence</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m12"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. M</h4><p class="mentor__field">Yale · Biostatistics · Cancer Genomics</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m13"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. W</h4><p class="mentor__field">Johns Hopkins · Neurodegeneration</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m14"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. K</h4><p class="mentor__field">Harvard · Neurobiology</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m15"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. T</h4><p class="mentor__field">MIT · Climate · Carbon Cycle</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m16"/></svg></div><span class="mentor__role">Prof.</span><h4 class="mentor__school">Prof. Y</h4><p class="mentor__field">Harvard · String Theory · Quantum Field</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CONTACT ============== -->
+<section class="contact" id="contact">
+  <svg class="sc sc-19" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="sc sc-20" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-21" aria-hidden="true"><use href="#ring"/></svg>
+
+  <div class="container">
+    <header class="section-head section-head--center">
+      <p class="eyebrow">Contact</p>
+      <h2 class="h2">The next Pinewood student?<br/><span class="u-mark">You.</span></h2>
+      <p class="section-head__sub">
+        Send us your interests, goals, and schedule. A Pinewood advisor replies within 24 hours
+        by email or WeChat.
+      </p>
+    </header>
+
+    <div class="contact__layout">
+      <a class="cc cc--email cc--lg" href="mailto:joycelyn@pinewood.top">
+        <svg viewBox="0 0 24 24" class="cc__ico" aria-hidden="true">
+          <rect x="2" y="5" width="20" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M3 7 L12 14 L21 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="cc__lbl">Email</span>
+        <span class="cc__val">joycelyn@pinewood.top</span>
+        <p class="cc__desc">Tell us your interests, target schools, and schedule. A Pinewood advisor replies within 24 hours by email.</p>
+        <span class="cc__cta">Write to us →</span>
+      </a>
+
+      <div class="cc cc--wechat cc--lg">
+        <svg viewBox="0 0 24 24" class="cc__ico" aria-hidden="true">
+          <path d="M9 3a6 6 0 1 0 4 11l3 1-1-3a6 6 0 0 0-6-9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="7" cy="9" r="1" fill="currentColor"/><circle cx="11" cy="9" r="1" fill="currentColor"/>
+          <path d="M14 11a5 5 0 1 1 5 8l-2 1 .5-2.5A5 5 0 0 1 14 11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="cc__lbl">WeChat</span>
+        <span class="cc__val">PineWood0502</span>
+        <div class="cc__qr">
+          <div class="cc__qr-img">
+            <img src="assets/wechat-qr.png" alt="Pinewood Academy WeChat QR" onerror="this.style.display='none'; this.parentNode.classList.add('cc__qr-placeholder')" />
+          </div>
+          <div class="cc__qr-hint">
+            <strong>Joycelyn</strong>
+            <span>Scan to add me on WeChat.</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <img src="assets/logo-original.png" alt="Pinewood Academy logo" />
+      <p class="footer__tag">Beyond Imagination　·　Crafted for Tomorrow</p>
+      <p class="footer__sm">Bespoke academic mentorship for ambitious high schoolers, undergrads, and graduate students.</p>
+    </div>
+    <div class="footer__col">
+      <h5>Programs</h5>
+      <a href="#programs">Faculty 1-on-1</a>
+      <a href="#programs">Small Seminars</a>
+      <a href="#programs">Custom Tutoring</a>
+      <a href="#programs">Competitions</a>
+    </div>
+    <div class="footer__col">
+      <h5>Pinewood</h5>
+      <a href="#about">About</a>
+      <a href="#process">Journey</a>
+      <a href="#outcomes">Outcomes</a>
+      <a href="#faculty">Faculty</a>
+    </div>
+    <div class="footer__col">
+      <h5>Contact</h5>
+      <a href="mailto:joycelyn@pinewood.top">joycelyn@pinewood.top</a>
+      <a href="#contact">WeChat: PineWood0502</a>
+      <a href="index.html">中文版 →</a>
+    </div>
+  </div>
+  <div class="footer__bar">
+    <span>© <span id="yr"></span> Pinewood Academy</span>
+    <span class="footer__bar-r">Explore the unknown, light the future.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

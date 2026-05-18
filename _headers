@@ -1,0 +1,23 @@
+# Cloudflare Pages headers — aggressive caching for China latency tolerance
+# Docs: https://developers.cloudflare.com/pages/configuration/headers/
+
+/*
+  X-Content-Type-Options: nosniff
+  X-Frame-Options: SAMEORIGIN
+  Referrer-Policy: strict-origin-when-cross-origin
+  Cache-Control: public, max-age=300, s-maxage=3600
+
+# Images / logo / QR — cache forever, content-hashed by filename
+/assets/*
+  Cache-Control: public, max-age=31536000, immutable
+
+# CSS / JS — moderately long cache, easy to bust via filename
+/*.css
+  Cache-Control: public, max-age=86400, s-maxage=2592000
+
+/*.js
+  Cache-Control: public, max-age=86400, s-maxage=2592000
+
+# HTML — short cache so edits propagate
+/*.html
+  Cache-Control: public, max-age=300, s-maxage=3600

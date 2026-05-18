@@ -1,0 +1,3 @@
+# Cloudflare Pages redirects
+# Force HTTPS (CF Pages does this by default but explicit is safer)
+# http://* https://:splat 301

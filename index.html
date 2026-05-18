@@ -1,0 +1,477 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Pinewood Academy · 松灵学院 — 突破想象 · 定制未来</title>
+  <meta name="description" content="松灵学院 Pinewood Academy 为中学生、大学生、研究生与博士生提供个性化背景提升服务：教授 1v1 科研、小班课、学科定制辅导（工程、物理、数学），及 John Locke、TCR、ISEF 等国际竞赛全程指导。" />
+  <!-- China-safe build: no external font CDN; uses local system fonts only -->
+  <link rel="preload" href="styles.css" as="style">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<!-- shared decorative SVG library -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="dia" viewBox="0 0 24 24"><path d="M12 1 L23 12 L12 23 L1 12 Z"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="M12 2l2.4 6.5L21 10l-5.3 4.2L17.4 21 12 17 6.6 21l1.7-6.8L3 10l6.6-1.5z"/></symbol>
+    <symbol id="ring" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke-width="3"/></symbol>
+    <symbol id="squig" viewBox="0 0 60 14"><path d="M2 7 Q 10 0, 17 7 T 32 7 T 47 7 T 60 7" stroke-width="2.4" fill="none" stroke-linecap="round"/></symbol>
+    <symbol id="bolt" viewBox="0 0 24 24"><path d="M13 1 L4 14 H11 L10 23 L20 9 H13 Z"/></symbol>
+    <symbol id="leaf" viewBox="0 0 24 24"><path d="M3 21 C 3 9, 12 3, 21 3 C 21 12, 15 21, 3 21 Z"/></symbol>
+
+    <!-- Cubist-style mentor portraits (fictional, original geometric faces) -->
+    <symbol id="m1" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><ellipse cx="40" cy="14" rx="14" ry="9" fill="#3D2B1F"/><polygon points="26,30 28,20 40,14 52,20 54,30 50,38 30,38" fill="#3D2B1F"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><rect x="33" y="41" width="5" height="1" fill="#1F1A18"/><rect x="43" y="41" width="5" height="1" fill="#1F1A18"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#B5612E"/><circle cx="25" cy="50" r="1.6" fill="#C9A46B"/><circle cx="55" cy="50" r="1.6" fill="#C9A46B"/></symbol>
+    <symbol id="m2" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#2A8B8B"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><path d="M24 38 Q 24 22 40 18 Q 56 22 56 38 L 50 36 L 48 30 L 32 30 L 30 36 Z" fill="#1F1A18"/><g stroke="#1F1A18" stroke-width="1" fill="rgba(255,255,255,0.05)"><circle cx="34" cy="44" r="3.5"/><circle cx="46" cy="44" r="3.5"/><line x1="37.5" y1="44" x2="42.5" y2="44"/></g><circle cx="34" cy="44" r="0.9" fill="#1F1A18"/><circle cx="46" cy="44" r="0.9" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#A04420"/></symbol>
+    <symbol id="m3" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#5C3E2A"/><polygon points="20,70 16,30 26,22 26,68" fill="#5C3E2A"/><polygon points="60,70 64,30 54,22 54,68" fill="#5C3E2A"/><polygon points="34,55 46,55 48,68 32,68" fill="#A06B40"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#C28858"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#D9A77E"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#A06B40"/><path d="M26 38 Q 24 20 40 14 Q 56 20 54 38 L 50 30 L 30 30 Z" fill="#5C3E2A"/><rect x="33" y="41" width="5" height="1" fill="#3A2410"/><rect x="43" y="41" width="5" height="1" fill="#3A2410"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#7A3914"/></symbol>
+    <symbol id="m4" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="34,55 46,55 48,68 32,68" fill="#A06B40"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#C28858"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#D9A77E"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#A06B40"/><path d="M26 38 Q 26 22 40 18 Q 54 22 54 38 L 50 28 L 30 28 Z" fill="#888888"/><polygon points="28,52 52,52 50,62 46,66 34,66 30,62" fill="#888888"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><rect x="33" y="41" width="5" height="1" fill="#5C5C5C"/><rect x="43" y="41" width="5" height="1" fill="#5C5C5C"/></symbol>
+    <symbol id="m5" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#2A8B8B"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,30 52,30 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,30 52,30 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,30 40,30 40,60 34,60 26,52" fill="#C99A6E"/><polygon points="26,36 30,40 30,30 28,32" fill="#6E6C6C"/><polygon points="54,36 50,40 50,30 52,32" fill="#6E6C6C"/><g stroke="#1F1A18" stroke-width="1" fill="rgba(255,255,255,0.05)"><circle cx="34" cy="44" r="3.8"/><circle cx="46" cy="44" r="3.8"/><line x1="37.8" y1="44" x2="42.2" y2="44"/></g><circle cx="34" cy="44" r="0.9" fill="#1F1A18"/><circle cx="46" cy="44" r="0.9" fill="#1F1A18"/></symbol>
+    <symbol id="m6" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="34,55 46,55 48,68 32,68" fill="#6E4528"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#95643F"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#B58660"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#6E4528"/><g fill="#1F1A18"><circle cx="28" cy="22" r="5"/><circle cx="35" cy="18" r="5"/><circle cx="42" cy="17" r="5"/><circle cx="49" cy="18" r="5"/><circle cx="55" cy="22" r="5"/><circle cx="26" cy="30" r="4"/><circle cx="54" cy="30" r="4"/></g><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#5A2E14"/></symbol>
+    <symbol id="m7" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#1F2A2C"/><polygon points="20,70 16,30 26,22 26,68" fill="#1F1A18"/><polygon points="60,70 64,30 54,22 54,68" fill="#1F1A18"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><path d="M26 38 Q 24 20 40 14 Q 56 20 54 38 L 50 30 L 30 30 Z" fill="#1F1A18"/><g stroke="#1F1A18" stroke-width="1" fill="rgba(255,255,255,0.05)"><circle cx="34" cy="44" r="3.5"/><circle cx="46" cy="44" r="3.5"/><line x1="37.5" y1="44" x2="42.5" y2="44"/></g><circle cx="34" cy="44" r="0.9" fill="#1F1A18"/><circle cx="46" cy="44" r="0.9" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#8B3018"/></symbol>
+    <symbol id="m8" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#5C3E2A"/><ellipse cx="64" cy="32" rx="6" ry="12" fill="#3D2B1F"/><polygon points="34,55 46,55 48,68 32,68" fill="#A06B40"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#C28858"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#D9A77E"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#A06B40"/><path d="M26 38 Q 26 20 40 16 Q 56 18 56 30 L 54 24 L 30 26 Z" fill="#3D2B1F"/><rect x="33" y="41" width="5" height="1" fill="#1F1A18"/><rect x="43" y="41" width="5" height="1" fill="#1F1A18"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#A04420"/></symbol>
+    <symbol id="m9" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><path d="M26 38 Q 26 20 40 16 Q 54 20 54 38 L 50 26 L 32 30 L 30 28 Z" fill="#999A9A"/><rect x="33" y="41" width="5" height="1" fill="#5C5C5C"/><rect x="43" y="41" width="5" height="1" fill="#5C5C5C"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#A04420"/></symbol>
+    <symbol id="m10" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#2A8B8B"/><circle cx="40" cy="22" r="20" fill="#1F1A18"/><polygon points="34,55 46,55 48,68 32,68" fill="#6E4528"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#95643F"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#B58660"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#6E4528"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#5A2E14"/><circle cx="22" cy="48" r="2" fill="none" stroke="#C9A46B" stroke-width="1.2"/><circle cx="58" cy="48" r="2" fill="none" stroke="#C9A46B" stroke-width="1.2"/></symbol>
+    <symbol id="m11" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#ED9E76"/><polygon points="34,55 46,55 48,68 32,68" fill="#A06B40"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#C28858"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#D9A77E"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#A06B40"/><path d="M26 38 Q 26 22 40 18 Q 54 22 54 38 L 50 28 L 30 28 Z" fill="#5C3E2A"/><g stroke="#1F1A18" stroke-width="1" fill="rgba(255,255,255,0.05)"><circle cx="34" cy="44" r="3.5"/><circle cx="46" cy="44" r="3.5"/><line x1="37.5" y1="44" x2="42.5" y2="44"/></g><circle cx="34" cy="44" r="0.9" fill="#1F1A18"/><circle cx="46" cy="44" r="0.9" fill="#1F1A18"/></symbol>
+    <symbol id="m12" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="34,55 46,55 48,68 32,68" fill="#6E4528"/><polygon points="28,30 52,30 54,52 46,60 34,60 26,52" fill="#95643F"/><polygon points="40,30 52,30 54,52 46,60 40,60" fill="#B58660"/><polygon points="28,30 40,30 40,60 34,60 26,52" fill="#6E4528"/><rect x="33" y="41" width="5" height="1" fill="#1F1A18"/><rect x="43" y="41" width="5" height="1" fill="#1F1A18"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#5A2E14"/></symbol>
+    <symbol id="m13" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="20,70 16,30 26,22 26,68" fill="#B8985C"/><polygon points="60,70 64,30 54,22 54,68" fill="#B8985C"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><path d="M26 38 Q 24 20 40 14 Q 56 20 54 38 L 50 30 L 30 30 Z" fill="#B8985C"/><rect x="33" y="41" width="5" height="1" fill="#7A5C2E"/><rect x="43" y="41" width="5" height="1" fill="#7A5C2E"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#A04420"/></symbol>
+    <symbol id="m14" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#2A8B8B"/><polygon points="34,55 46,55 48,68 32,68" fill="#6E4528"/><polygon points="28,34 52,34 54,52 46,60 34,60 26,52" fill="#95643F"/><polygon points="40,34 52,34 54,52 46,60 40,60" fill="#B58660"/><polygon points="28,34 40,34 40,60 34,60 26,52" fill="#6E4528"/><path d="M26 34 Q 26 24 40 22 Q 54 24 54 34 L 50 28 L 30 30 Z" fill="#3A2410"/><rect x="33" y="41" width="5" height="1" fill="#1F1A18"/><rect x="43" y="41" width="5" height="1" fill="#1F1A18"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#5A2E14"/></symbol>
+    <symbol id="m15" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#3A4B4D"/><polygon points="34,55 46,55 48,68 32,68" fill="#A06B40"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#C28858"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#D9A77E"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#A06B40"/><path d="M22 40 Q 22 18 40 14 Q 58 18 58 40 L 54 38 L 54 32 L 50 28 L 30 28 L 26 32 L 26 38 Z" fill="#1F1A18"/><g stroke="#1F1A18" stroke-width="1" fill="rgba(255,255,255,0.05)"><circle cx="34" cy="44" r="3.5"/><circle cx="46" cy="44" r="3.5"/><line x1="37.5" y1="44" x2="42.5" y2="44"/></g><circle cx="34" cy="44" r="0.9" fill="#1F1A18"/><circle cx="46" cy="44" r="0.9" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#8B3018"/></symbol>
+    <symbol id="m16" viewBox="0 0 80 80"><rect width="80" height="80" fill="#1F2A2C"/><polygon points="10,80 18,70 62,70 70,80" fill="#5C3E2A"/><circle cx="40" cy="10" r="9" fill="#1F1A18"/><polygon points="34,55 46,55 48,68 32,68" fill="#C99A6E"/><polygon points="28,38 52,38 54,52 46,60 34,60 26,52" fill="#E0B68A"/><polygon points="40,38 52,38 54,52 46,60 40,60" fill="#F4D5B5"/><polygon points="28,38 40,38 40,60 34,60 26,52" fill="#C99A6E"/><path d="M26 38 Q 26 22 40 18 Q 54 22 54 38 L 52 30 L 48 36 L 32 36 L 28 30 Z" fill="#1F1A18"/><rect x="33" y="41" width="5" height="1" fill="#1F1A18"/><rect x="43" y="41" width="5" height="1" fill="#1F1A18"/><ellipse cx="35" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><ellipse cx="46" cy="44" rx="1.6" ry="1" fill="#1F1A18"/><polygon points="35,53 45,53 43,56 37,56" fill="#8B3018"/></symbol>
+  </defs>
+</svg>
+
+<!-- ============== NAV ============== -->
+<header class="nav" id="nav">
+  <div class="nav__inner">
+    <a href="#top" class="nav__logo" aria-label="Pinewood Academy">
+      <img src="assets/logo-original.png" alt="松灵学院 Pinewood Academy" />
+    </a>
+    <nav class="nav__links" aria-label="主导航">
+      <a href="#about">关于松灵</a>
+      <a href="#programs">课程项目</a>
+      <a href="#process">研究路径</a>
+      <a href="#outcomes">学员收获</a>
+      <a href="#faculty">明星导师</a>
+      <a href="#contact" class="nav__cta">联系我们 →</a>
+      <div class="lang">
+        <span class="lang__cur">中</span>
+        <a href="english.html" class="lang__alt">EN</a>
+      </div>
+    </nav>
+    <button class="nav__burger" aria-label="菜单" aria-controls="mobileMenu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+  <nav class="nav__mobile" id="mobileMenu" hidden>
+    <a href="#about">关于松灵</a>
+    <a href="#programs">课程项目</a>
+    <a href="#process">研究路径</a>
+    <a href="#outcomes">学员收获</a>
+    <a href="#faculty">明星导师</a>
+    <a href="#contact" class="nav__cta">联系我们</a>
+    <a href="english.html" class="lang-m">English →</a>
+  </nav>
+</header>
+
+<a id="top"></a>
+
+<!-- ============== HERO ============== -->
+<section class="hero">
+  <svg class="sc sc-1" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-2" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="sc sc-4" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-5" aria-hidden="true"><use href="#leaf"/></svg>
+
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow">Pinewood Academy · 松灵学院</p>
+      <h1 class="hero__title">
+        探未知之境，<br/>
+        <span class="hero__highlight">启未来之光</span>
+        <svg class="hl-squig" aria-hidden="true"><use href="#squig"/></svg>
+      </h1>
+      <p class="hero__sub">
+        为追求卓越的中学生 / 大学生 / 研究生 / 博士生，量身打造高端背景提升与学术研究路径。<br/>
+        汇聚名校教授与业界顶尖专家，让你的好奇心被认真对待。
+      </p>
+      <div class="hero__cta">
+        <a href="#programs" class="btn btn--primary">浏览课程项目</a>
+        <a href="#contact" class="btn btn--ghost">直接联系松灵 →</a>
+      </div>
+      <div class="hero__tag">突破想象　|　定制未来</div>
+    </div>
+
+    <div class="hero__media">
+      <div class="hero__diamond">
+        <img src="assets/hero-science.png" alt="松灵学员在实验室探索科学" />
+      </div>
+      <span class="shape shape--blob blob-1" aria-hidden="true"></span>
+      <span class="shape shape--blob blob-2" aria-hidden="true"></span>
+      <span class="shape shape--circle circle-1" aria-hidden="true"></span>
+      <svg class="shape shape--star" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 2l2.4 6.5L21 10l-5.3 4.2L17.4 21 12 17 6.6 21l1.7-6.8L3 10l6.6-1.5z"/></svg>
+      <svg class="shape shape--bolt" aria-hidden="true"><use href="#bolt"/></svg>
+    </div>
+  </div>
+
+  <svg class="hero__wave" viewBox="0 0 1440 80" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 60 C 240 0, 480 100, 720 60 S 1200 20, 1440 60 L1440 80 L0 80 Z" />
+  </svg>
+</section>
+
+<!-- ============== STATS BAND ============== -->
+<section class="stats">
+  <div class="container">
+    <div class="stats__grid">
+      <svg class="stats__deco s-d-1" aria-hidden="true"><use href="#dia"/></svg>
+      <svg class="stats__deco s-d-2" aria-hidden="true"><use href="#star"/></svg>
+
+      <div class="stat">
+        <div class="stat__num">100<span>+</span></div>
+        <div class="stat__lbl">全球名校教授</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">1000<span>+</span></div>
+        <div class="stat__lbl">业界顶尖专家</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">50<span>+</span></div>
+        <div class="stat__lbl">学科与竞赛方向</div>
+      </div>
+      <div class="stat">
+        <div class="stat__num">100<span>%</span></div>
+        <div class="stat__lbl">全定制学术路径</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== ABOUT ============== -->
+<section class="about" id="about">
+  <svg class="sc sc-6" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="sc sc-7" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-8" aria-hidden="true"><use href="#squig"/></svg>
+
+  <div class="container about__grid">
+    <div class="about__media">
+      <img src="assets/about-photo.jpg" alt="松灵学院学术氛围" class="about__photo" />
+      <span class="shape shape--blob blob-3" aria-hidden="true"></span>
+      <span class="shape shape--ring ring-1" aria-hidden="true"></span>
+    </div>
+    <div class="about__copy">
+      <p class="eyebrow eyebrow--peach">About Pinewood</p>
+      <h2 class="h2">我们相信，<br/>每位学员都拥有<span class="u-mark">独一无二</span>的未来。</h2>
+      <p class="lead">
+        松灵学院致力于为学员提供个性化教育支持与高端项目咨询服务。
+        我们围绕每位学生的兴趣、特长与升学目标，构建从课程、科研到竞赛的完整路径。
+      </p>
+      <p>
+        在传统教育体系下，学生往往要到研究生阶段才能接触系统性的课题、文献训练与一流导师；
+        在松灵学院的平台上，学员能够在中学时期就走进顶尖科学家、行业领袖的研究现场，
+        以"科研 + 兴趣 + 创新"的方式深入理解世界的复杂与美。
+      </p>
+      <ul class="about__bullets">
+        <li><strong>个性化</strong>—— 1v1 顾问深度访谈，匹配兴趣与院校画像。</li>
+        <li><strong>高规格</strong>—— 教授、博士与业界专家亲自指导研究全流程。</li>
+        <li><strong>有温度</strong>—— 全程班主任陪跑，关注学员节奏与情绪状态。</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PROGRAMS ============== -->
+<section class="programs" id="programs">
+  <svg class="sc sc-9" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-10" aria-hidden="true"><use href="#bolt"/></svg>
+  <svg class="sc sc-11" aria-hidden="true"><use href="#ring"/></svg>
+
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow">Program Lineup · 课程项目</p>
+      <h2 class="h2">为每一种好奇心，<br/>都准备了一条<span class="u-mark">成长路径</span>。</h2>
+      <p class="section-head__sub">
+        从教授级一对一研究，到精品小班、学科定制与国际竞赛——你想要的，松灵都为你铺好。
+      </p>
+    </header>
+
+    <div class="programs__grid">
+      <article class="card card--teal">
+        <div class="card__media">
+          <img src="assets/p-1v1.jpg" alt="教授一对一深度科研" loading="lazy"/>
+          <div class="card__chip">Mentor 1v1</div>
+        </div>
+        <div class="card__body">
+          <span class="card__tag">01 / 教授一对一</span>
+          <h3 class="card__title">教授一对一课程</h3>
+          <p>
+            松灵学院携手全球顶级教授，为学员提供一对一深度指导。
+            根据研究兴趣，定位个人学术目标；导师亲自带题、研究方法系统训练。
+          </p>
+          <ul class="card__points">
+            <li>论文方向选定 · 文献调研</li>
+            <li>独立研究 · 数据分析</li>
+            <li>论文撰写 · 推荐信支持</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card card--cream">
+        <div class="card__media">
+          <img src="assets/p-class.jpg" alt="精品小班讨论" loading="lazy"/>
+          <div class="card__chip">Small Class</div>
+        </div>
+        <div class="card__body">
+          <span class="card__tag">02 / 精品小班</span>
+          <h3 class="card__title">教授小班课</h3>
+          <p>
+            由顶级教授亲自带的 3–6 人精品小班。注重知识广度与跨学科联结，
+            从 STEM 到人文、商科、艺术，激发深度讨论。
+          </p>
+          <ul class="card__points">
+            <li>3–6 人精品班型</li>
+            <li>同伴互动 · 探讨式学习</li>
+            <li>可作为升学背景展示</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card card--peach">
+        <div class="card__media">
+          <img src="assets/p-tutor.jpg" alt="学科定制辅导" loading="lazy"/>
+          <div class="card__chip">Custom Tutor</div>
+        </div>
+        <div class="card__body">
+          <span class="card__tag">03 / 学科定制</span>
+          <h3 class="card__title">一对一定制服务</h3>
+          <p>
+            针对学员当下卡点、目标分数与升学需要，定制 1v1 强化辅导。
+            覆盖 STEM 主科至小众竞赛科目，灵活排课。
+          </p>
+          <ul class="card__points">
+            <li>工程 Engineering</li>
+            <li>物理 Physics</li>
+            <li>数学 Mathematics 等学科</li>
+          </ul>
+        </div>
+      </article>
+
+      <article class="card card--mint">
+        <div class="card__media">
+          <img src="assets/p-essay.jpg" alt="国际竞赛写作与备赛" loading="lazy"/>
+          <div class="card__chip">Competitions</div>
+        </div>
+        <div class="card__body">
+          <span class="card__tag">04 / 国际竞赛</span>
+          <h3 class="card__title">国际竞赛项目</h3>
+          <p>
+            从赛题解读到最终提交，我们陪你打通整个备赛链路。
+            写作训练、研究方法、文献支持，一项不少。
+          </p>
+          <ul class="card__points">
+            <li>John Locke Essay Competition</li>
+            <li>The Concord Review (TCR)</li>
+            <li>ISEF 国际科学与工程大奖赛 等</li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== PROCESS ============== -->
+<section class="process" id="process">
+  <svg class="sc sc-12" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="sc sc-13" aria-hidden="true"><use href="#leaf"/></svg>
+  <svg class="sc sc-14" aria-hidden="true"><use href="#dia"/></svg>
+
+  <div class="container">
+    <header class="section-head section-head--center">
+      <p class="eyebrow eyebrow--peach">Research Journey · 研究路径</p>
+      <h2 class="h2">六大节奏，<br/>让一篇研究<span class="u-mark">真正成形</span>。</h2>
+      <p class="section-head__sub">
+        每一节都设有明确目标与执行清单，导师与班主任双线陪跑，杜绝"半途而废"的科研。
+      </p>
+    </header>
+
+    <ol class="steps">
+      <li class="step">
+        <span class="step__num">01</span>
+        <h4>选题与研究基础</h4>
+        <p>结合学员兴趣与院校画像，细化为可落地的研究问题；明确假设与研究计划。</p>
+      </li>
+      <li class="step">
+        <span class="step__num">02</span>
+        <h4>文献综述与笔记</h4>
+        <p>系统检索高质量文献，建立属于自己的研究知识地图，找到你研究的位置。</p>
+      </li>
+      <li class="step">
+        <span class="step__num">03</span>
+        <h4>方法论与数据收集</h4>
+        <p>实验、问卷、田野或前沿数据——根据学科选定方法，启动真正的"动手研究"。</p>
+      </li>
+      <li class="step">
+        <span class="step__num">04</span>
+        <h4>数据分析与初步发现</h4>
+        <p>导师指导下解读结果，验证或反驳假设，并推进进一步发现。</p>
+      </li>
+      <li class="step">
+        <span class="step__num">05</span>
+        <h4>讨论与结论撰写</h4>
+        <p>定义研究在所属领域中的位置，提炼贡献与局限，形成学术写作的核心骨架。</p>
+      </li>
+      <li class="step">
+        <span class="step__num">06</span>
+        <h4>论文结构化与推荐信</h4>
+        <p>论文打磨投稿，匹配教授推荐信，为升学与未来学术之路提供有力背书。</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============== OUTCOMES (now 6 cards 3x2) ============== -->
+<section class="outcomes" id="outcomes">
+  <svg class="sc sc-15" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="sc sc-16" aria-hidden="true"><use href="#dia"/></svg>
+
+  <div class="container outcomes__grid">
+    <div class="outcomes__intro">
+      <p class="eyebrow">Project Outcomes · 学员收获</p>
+      <h2 class="h2">不仅是一篇论文 / 一个科研项目 / 一项专利。<br/>是看世界的方式<br/><span class="u-mark-light">被刷新</span>。</h2>
+      <p>
+        松灵的项目尽头从来不是一篇 paper、一个奖项，而是学员在思维方式、学术能力与职业视野上的整体跃迁。
+      </p>
+    </div>
+
+    <div class="outcomes__cards">
+      <div class="oc"><h4>跨学科素养</h4><p>在多学科互动中训练科学、人文、艺术与社会议题的综合视角。</p></div>
+      <div class="oc"><h4>学术成果</h4><p>完成具有学术意义的论文、研究计划或商业案例分析，形成真实的作品集。</p></div>
+      <div class="oc"><h4>实践能力</h4><p>科研流程实战训练，将抽象方法迁移到日常学习与未来工作。</p></div>
+      <div class="oc"><h4>名校推荐信</h4><p>由教授、博士及业界专家亲自撰写，为升学申请提供高质量学术背书。</p></div>
+      <div class="oc"><h4>职业生涯规划</h4><p>与导师深入对话，提前看清专业方向、行业生态与未来可能性。</p></div>
+      <div class="oc"><h4>批判性思维</h4><p>用证据说话、用方法思考——在论辩与质询中建立属于你的判断力。</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FACULTY ============== -->
+<section class="faculty" id="faculty">
+  <svg class="sc sc-17" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-18" aria-hidden="true"><use href="#leaf"/></svg>
+
+  <div class="container">
+    <header class="section-head">
+      <p class="eyebrow eyebrow--peach">Faculty · 明星导师</p>
+      <h2 class="h2">教授来自<br/>你所向往的<span class="u-mark">那些名字</span>。</h2>
+      <p class="section-head__sub">
+        松灵导师团遍布常春藤、牛剑及全球研究型大学，覆盖人文、社科、STEM 与商科主流方向。
+      </p>
+    </header>
+
+    <div class="mentors-grid">
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m1"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">E 教授</h4><p class="mentor__field">康奈尔大学 · 全球发展 · 公共政策</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m2"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">B 教授</h4><p class="mentor__field">康奈尔大学 · 气候变化 · 环境可持续</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m3"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">B 教授</h4><p class="mentor__field">牛津大学 · 东方学 · 中东研究</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m4"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">B 教授</h4><p class="mentor__field">剑桥大学 · 社会与政治理论</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m5"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">W 教授</h4><p class="mentor__field">布朗大学 · 东亚研究 · 电影</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m6"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">G 教授</h4><p class="mentor__field">宾夕法尼亚大学 · 中国思想史</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m7"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">R 教授</h4><p class="mentor__field">宾夕法尼亚大学 · 美国宪法</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m8"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">Z 教授</h4><p class="mentor__field">普林斯顿大学 · 环境治理 · 人类学</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m9"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">P 教授</h4><p class="mentor__field">芝加哥大学 · 丝绸之路 · 宗教史</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m10"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">K 教授</h4><p class="mentor__field">MIT · 语言哲学</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m11"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">H 教授</h4><p class="mentor__field">哥伦比亚大学 · 伊斯兰法学</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m12"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">M 教授</h4><p class="mentor__field">耶鲁大学 · 生物统计 · 癌症组学</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m13"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">W 教授</h4><p class="mentor__field">约翰霍普金斯大学 · 神经退行性疾病</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m14"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">K 教授</h4><p class="mentor__field">哈佛大学 · 神经生物学</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m15"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">T 教授</h4><p class="mentor__field">MIT · 全球变暖 · 碳循环</p></article>
+      <article class="mentor"><div class="mentor__ava"><svg viewBox="0 0 80 80"><use href="#m16"/></svg></div><span class="mentor__role">教授</span><h4 class="mentor__school">Y 教授</h4><p class="mentor__field">哈佛大学 · 弦理论 · 量子场论</p></article>
+    </div>
+  </div>
+</section>
+
+<!-- ============== CONTACT (static, WeChat-first) ============== -->
+<section class="contact" id="contact">
+  <svg class="sc sc-19" aria-hidden="true"><use href="#star"/></svg>
+  <svg class="sc sc-20" aria-hidden="true"><use href="#dia"/></svg>
+  <svg class="sc sc-21" aria-hidden="true"><use href="#ring"/></svg>
+
+  <div class="container">
+    <header class="section-head section-head--center">
+      <p class="eyebrow">Contact · 联系我们</p>
+      <h2 class="h2">下一位<br/>松灵学员，<span class="u-mark">是你</span>。</h2>
+      <p class="section-head__sub">
+        告诉我们你的兴趣、目标与时间安排，松灵顾问会在 24 小时内通过邮箱或微信与你联系。
+      </p>
+    </header>
+
+    <div class="contact__layout">
+      <a class="cc cc--email cc--lg" href="mailto:joycelyn@pinewood.top">
+        <svg viewBox="0 0 24 24" class="cc__ico" aria-hidden="true">
+          <rect x="2" y="5" width="20" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/>
+          <path d="M3 7 L12 14 L21 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="cc__lbl">邮箱咨询</span>
+        <span class="cc__val">joycelyn@pinewood.top</span>
+        <p class="cc__desc">告诉我们你的兴趣方向、目标院校与时间安排，松灵顾问会在 24 小时内通过邮箱与你联系。</p>
+        <span class="cc__cta">写信给我们 →</span>
+      </a>
+
+      <div class="cc cc--wechat cc--lg">
+        <svg viewBox="0 0 24 24" class="cc__ico" aria-hidden="true">
+          <path d="M9 3a6 6 0 1 0 4 11l3 1-1-3a6 6 0 0 0-6-9z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+          <circle cx="7" cy="9" r="1" fill="currentColor"/><circle cx="11" cy="9" r="1" fill="currentColor"/>
+          <path d="M14 11a5 5 0 1 1 5 8l-2 1 .5-2.5A5 5 0 0 1 14 11z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/>
+        </svg>
+        <span class="cc__lbl">微信咨询</span>
+        <span class="cc__val">PineWood0502</span>
+        <div class="cc__qr">
+          <div class="cc__qr-img">
+            <img src="assets/wechat-qr.png" alt="松灵学院微信二维码" onerror="this.style.display='none'; this.parentNode.classList.add('cc__qr-placeholder')" />
+          </div>
+          <div class="cc__qr-hint">
+            <strong>Joycelyn</strong>
+            <span>扫一扫，添加我为朋友。</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============== FOOTER ============== -->
+<footer class="footer">
+  <div class="container footer__grid">
+    <div class="footer__brand">
+      <img src="assets/logo-original.png" alt="Pinewood Academy logo" />
+      <p class="footer__tag">突破想象　·　定制未来</p>
+      <p class="footer__sm">为追求卓越的中学生、大学生与研究生提供个性化背景提升服务。</p>
+    </div>
+    <div class="footer__col">
+      <h5>课程项目</h5>
+      <a href="#programs">教授一对一</a>
+      <a href="#programs">教授小班课</a>
+      <a href="#programs">学科定制辅导</a>
+      <a href="#programs">国际竞赛</a>
+    </div>
+    <div class="footer__col">
+      <h5>了解松灵</h5>
+      <a href="#about">关于我们</a>
+      <a href="#process">研究路径</a>
+      <a href="#outcomes">学员收获</a>
+      <a href="#faculty">明星导师</a>
+    </div>
+    <div class="footer__col">
+      <h5>联系</h5>
+      <a href="mailto:joycelyn@pinewood.top">joycelyn@pinewood.top</a>
+      <a href="#contact">微信号 PineWood0502</a>
+      <a href="english.html">English Version →</a>
+    </div>
+  </div>
+  <div class="footer__bar">
+    <span>© <span id="yr"></span> Pinewood Academy · 松灵学院</span>
+    <span class="footer__bar-r">探未知之境，启未来之光</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
